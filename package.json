@@ -1,0 +1,53 @@
+{
+  "name": "madelint",
+  "version": "1.0.0",
+  "author": "MisakaSFO (https://github.com/MisakaSFO)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MisakaSFO/MaDeLint.git"
+  },
+  "homepage": "https://github.com/MisakaSFO/MaDeLint#readme",
+  "bugs": {
+    "url": "https://github.com/MisakaSFO/MaDeLint/issues"
+  },
+  "keywords": [
+    "madelint",
+    "ai-agents",
+    "codex",
+    "claude-code",
+    "cursor",
+    "local-first",
+    "chat-history",
+    "profanity",
+    "year-in-review"
+  ],
+  "files": [
+    "src",
+    "ui"
+  ],
+  "type": "module",
+  "description": "码德 MaDe · 代码是 AI 写的，脏话是你说的。",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "bin": {
+    "madelint": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "dev": "node src/cli.js",
+    "demo": "node src/cli.js --demo",
+    "build": "node src/build.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "5.101.2",
+    "@tanstack/react-table": "8.21.3",
+    "esbuild": "0.28.2",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0"
+  }
+}

@@ -1,0 +1,2670 @@
+# 每行一个词条。简繁相同或多语共用的词只收录一次。
+# 同一位置按最长词匹配，骂人分轻、中、重三档。
+
+# zh-Hans · 简体中文及简繁通用写法
+[骂人·轻度]
+笨蛋
+笨死了
+笨得要死
+笨到家了
+你真笨
+你太笨
+你怎么这么笨
+你怎么这么傻
+你是傻子
+你是不是傻
+你真傻
+你个傻瓜
+你个憨憨
+你个呆子
+小笨蛋
+大笨蛋
+傻乎乎的
+你真蠢
+太蠢
+这么蠢
+蠢死了
+蠢得要死
+蠢到家了
+怎么这么蠢
+脑子呢
+你真菜
+你太菜
+菜得抠脚
+你个菜鸟
+你是木头吗
+笨手笨脚
+你个糊涂虫
+榆木脑袋
+你个二货
+傻帽
+笨比
+憨憨一个
+你真是个笨蛋
+你怎么那么笨
+笨得像猪
+[骂人·中度]
+蠢猪
+蠢货
+蠢蛋
+蠢材
+蠢驴
+蠢狗
+蠢东西
+你是个猪头
+你是猪头
+你这头蠢猪
+你丫的
+蠢得像猪
+猪脑子
+猪脑袋
+猪头三
+你个猪
+你是猪
+你这头猪
+你是头猪
+你连猪都不如
+废物
+废柴
+废物东西
+你个废物
+废物点心
+废人一个
+纯纯废物
+没用的东西
+饭桶
+窝囊废
+无能的废物
+草包一个
+傻缺
+傻叉
+沙雕
+脑残
+脑瘫
+智障
+弱智
+白痴
+低能儿
+低能东西
+你没脑子
+没脑子
+没长脑子
+脑子进水
+脑子坏了
+脑子有坑
+脑子被驴踢了
+你脑子呢
+你有脑子吗
+不长脑子
+脑子有病
+你有病
+你是不是有病
+有病吧
+你是有病
+你是不是瞎
+你瞎了
+眼瞎
+你是瞎子
+你是聋子
+你是不是聋
+你是文盲
+听不懂人话
+看不懂人话
+不会说人话
+你配吗
+你是什么东西
+你算什么东西
+你也配
+你个垃圾
+你是垃圾
+你是个垃圾
+你这个垃圾
+你个废材
+你就是垃圾
+你真是个垃圾
+你就是个垃圾
+你这垃圾
+垃圾玩意
+垃圾东西
+垃圾ai
+辣鸡
+狗东西
+狗玩意
+狗脑子
+狗都比你强
+狗都不如
+人渣
+畜生
+混蛋
+王八蛋
+混账东西
+混账玩意
+龟孙子
+龟儿子
+臭不要脸
+不要脸的东西
+无耻之徒
+死骗子
+你个骗子
+你个傻子
+你是个傻子
+给我闭嘴
+闭嘴吧你
+给老子闭嘴
+你给我滚
+给我滚
+滚蛋
+滚开
+滚远点
+滚一边去
+滚出去
+滚犊子
+滚吧你
+滚回去
+你他妈
+你他妈的
+你他娘的
+你特么
+你tmd
+你tm的
+你个蠢货
+你个蠢猪
+你个蠢蛋
+你怎么这么蠢
+你是个蠢猪
+憨批
+傻狗
+死变态
+你神经病
+你个神经病
+神经病吧
+死开
+去你的
+去你妹的
+你脑子进水
+你个傻缺
+[骂人·重度]
+操你妈
+操你妈了个逼
+操你麻痹
+曹尼玛
+艹尼马
+你妈个蛋
+操你妈个b
+操你老母
+滚你妈个逼
+你妈卖批
+操你m
+你妈b
+你麻痹
+你个狗娘养的
+滚你大爷的
+你给老子去死
+你这个傻逼
+操你妈的
+我操你妈
+我操你妈的
+操你老妈
+操尼玛
+草你妈
+我草你妈
+草你马
+草泥马
+草尼玛
+艹你妈
+我艹你妈
+艹尼玛
+艹你马
+肏你妈
+我肏你妈
+日你妈
+我日你妈
+日你大爷
+日你仙人
+日你祖宗
+干你娘
+干你妈
+干你老母
+操你娘
+操你大爷
+操你祖宗
+操你全家
+操你丫
+操你马
+操你🐴
+草你🐴
+艹你🐴
+cao你妈
+c你妈
+cnm
+cnmb
+wcnm
+nmsl
+qnmd
+qnmlgb
+gnmd
+你妈死了
+你妈炸了
+你妈逼
+你妈个逼
+你妈了个逼
+你妈的
+去你妈
+去你妈的
+去你大爷
+去你娘的
+去你丫的
+去你的妈
+去尼玛
+去他妈的你
+滚你妈
+滚你妈的
+滚你娘的
+你他妈去死
+你给我去死
+你怎么不去死
+去死
+去死吧
+死一边去
+死全家
+全家死光
+全家暴毙
+不得好死
+出门被车撞
+去吃屎
+吃屎去
+狗日的
+狗娘养的
+狗杂种
+杂种
+狗崽子
+狗逼
+狗比东西
+畜生不如
+贱人
+贱货
+贱种
+贱逼
+婊子
+臭婊子
+傻逼
+傻屄
+傻比
+傻批
+傻币
+傻哔
+傻b
+傻x
+傻屌
+沙比
+沙币
+沙逼
+煞笔
+大傻逼
+死傻逼
+二逼
+蠢逼
+蠢比
+蠢b
+脑残玩意
+sb
+煞比
+脑瘫玩意
+妈的智障
+你妈了个b
+你妈个b
+我操尼玛
+我日你大爷
+操他妈的你
+屮你妈
+操你吗
+肏你娘
+吃屎
+滚你丫的
+傻杯
+傻波一
+傻13
+sb玩意
+脑子进屎
+死妈
+死爹死妈
+你是不是傻逼
+你是不是傻b
+你是不是傻批
+你是不是傻比
+你是不是傻屌
+你是不是傻x
+你个傻逼
+你是个傻逼
+你妈的逼
+操你妈逼
+操你妈个逼
+艹你大爷
+你他妈的傻逼
+[粗口]
+卧槽
+操
+淦
+妈的个逼
+卧了个大槽
+卧糟
+我糙
+操蛋
+我尼玛的
+妈批
+他娘了个腿
+卧草
+卧艹
+卧操
+窝草
+我槽
+我操
+我艹
+我草
+我靠
+我日
+我擦
+我去他妈的
+我他妈
+我他妈的
+我特么
+我特么的
+我他娘的
+我尼玛
+我了个去
+我勒个去
+他妈的
+他妈
+她妈的
+他娘的
+他大爷的
+他奶奶的
+他喵的
+特么
+特么的
+特喵的
+妈的
+妈了个逼
+妈个逼
+妈蛋
+妈卖批
+妈了个巴子
+尼玛
+尼玛的
+麻了个痹
+操了
+真他妈
+真特么
+操他妈
+去他妈
+去他妈的
+去他的
+日了狗
+日了个狗
+见了鬼了
+见鬼了
+真见鬼
+艹
+肏
+鸡巴
+鸡吧
+几把玩意
+什么jb
+什么j8
+什么几把
+狗屁
+狗屎
+放屁
+法克
+woc
+tmd
+tm的
+mmp
+mdzz
+wtmd
+他妈了个巴子
+卧了个槽
+我了个槽
+卧靠
+我勒个擦
+真他妈的
+沃日
+什么鸡巴
+妈勒个逼
+[吐槽]
+我服了
+我真服
+我真的服
+我也是服
+真服了
+服了你
+服了都
+服了呀
+你在搞什么
+你到底在干什么
+你在干什么啊
+你在搞啥
+你在搞笑
+你在逗我
+你在耍我
+你在开玩笑
+你认真的吗
+你是认真的么
+你是不是在逗我
+你能不能行
+你到底会不会
+你行不行
+这都不会
+能不能动动脑子
+你能不能看懂
+听不懂我说
+你看不懂吗
+你又来了
+搞什么飞机
+搞毛啊
+你搞错了吧
+搞什么啊
+搞什么鬼
+搞砸了
+又搞砸了
+气死我了
+气死了
+气炸了
+快气疯了
+受不了了
+我受够了
+我崩溃了
+真无语
+无语死了
+无语了
+我无语
+无语至极
+离谱
+离大谱
+太离谱了
+离了大谱
+荒唐至极
+太荒谬了
+扯淡
+别扯淡
+太扯了
+别扯了
+简直了
+莫名其妙
+真的假的啊
+没救了
+犯什么病
+什么鬼
+什么鬼东西
+什么垃圾
+什么破玩意
+什么玩意儿
+这什么玩意
+这是什么玩意
+这是啥玩意
+垃圾代码
+垃圾逻辑
+垃圾啊
+真垃圾
+太垃圾
+一坨屎
+一坨狗屎
+一坨大便
+写的什么玩意
+写的什么鬼
+写的什么垃圾
+屎山
+烂透了
+烂死了
+太烂了
+稀烂
+烂到家了
+一塌糊涂
+乱七八糟
+狗屁不通
+一派胡言
+胡说八道
+胡扯
+胡编乱造
+又在瞎编
+别再瞎编
+别胡说
+瞎扯
+瞎写
+瞎改
+瞎搞
+别瞎
+别瞎搞
+能不能别瞎
+乱改
+乱写一通
+又改错了
+又错了
+还是错的
+还是不行啊
+怎么又错
+又坏了
+越改越烂
+越改越糟
+越改越乱
+越修越坏
+越改越差
+改了个寂寞
+白改了
+又把代码改坏了
+根本没改
+根本没解决
+完全没用
+这也太差了
+反复犯错
+说了多少次
+说了多少遍
+说多少遍了
+讲了多少遍
+我说了几遍
+到底要说几次
+你又忘了
+又在绕圈
+一直在绕圈
+答非所问
+驴唇不对马嘴
+别答非所问
+完全没听懂
+废话真多
+净说废话
+少废话
+别废话
+一堆废话
+全是废话
+别再敷衍
+糊弄我
+浪费我时间
+白费劲
+浪费我的时间
+浪费我的token
+浪费token
+浪费额度
+又在幻觉
+又开始胡说
+瞎编乱造
+别再乱改
+无语至极了
+你到底想干嘛
+简直是浪费时间
+神经啊
+什么破代码
+怎么又来了
+牛头不对马嘴
+垃圾模型
+垃圾回答
+垃圾输出
+你在想什么啊
+瞎几把改
+别胡乱改
+怎么总是出错
+
+# zh-Hant · 繁體及地區用語
+[骂人·轻度]
+你怎麼這麼笨
+你怎麼這麼傻
+你個笨蛋
+你個傻瓜
+你個呆子
+你是笨蛋嗎
+這麼蠢
+腦子呢
+你個菜鳥
+你個二貨
+你是木頭嗎
+笨手笨腳
+你個豬頭
+你這個笨蛋
+你這個傻瓜
+你傻㗎
+你係咪傻
+[骂人·中度]
+蠢豬
+你這頭蠢豬
+你是個豬頭
+你是豬頭
+蠢貨
+蠢驢
+蠢東西
+你是豬
+你個豬
+你這頭豬
+你個傻仔
+你係咪白痴
+你係咪有病
+豬腦袋
+豬腦子
+廢物
+廢柴
+廢物東西
+沒用的東西
+廢到笑
+廢到不行
+你這個廢物
+飯桶
+窩囊廢
+腦殘
+腦癱
+白癡
+智障兒
+低能兒
+你沒腦子
+沒腦子
+沒長腦子
+腦子有病
+腦袋有洞
+腦袋裝什麼
+腦子進水
+腦子壞了
+你有腦子嗎
+你是白痴嗎
+你是智障嗎
+聽不懂人話
+看不懂人話
+不會說人話
+你是聾子嗎
+你算什麼東西
+你個垃圾
+你這個垃圾
+你是個垃圾
+你真是個垃圾
+垃圾東西
+狗東西
+狗都比你強
+你這個爛貨
+爛東西
+臭三八
+死騙子
+你個騙子
+混帳
+王八羔子
+龜兒子
+不要臉
+你給我閉嘴
+閉嘴啦
+滾蛋
+滾開
+給我滾
+滾遠點
+滾出去
+你他媽
+你他媽的
+你個白癡
+你個廢柴
+戇居
+戇鳩
+死蠢
+你痴線
+你黐線
+你怎麼這麼蠢
+你這隻蠢豬
+你個蠢豬
+幹你妹
+頂你個肺
+你有病嗎
+你是神經病
+你這白痴
+死變態
+[骂人·重度]
+操你媽
+操你媽的
+我操你媽
+我操你媽的
+草你媽
+我草你媽
+艹你媽
+肏你媽
+日你媽
+幹你娘
+幹你老師咧
+幹你媽的
+操你媽逼
+屌你老母個閪
+幹你娘咧
+幹你娘機掰
+幹你媽
+幹你老母
+幹恁娘
+幹林娘
+幹你老師
+幹拎娘
+幹你全家
+幹你祖宗
+你媽的
+你媽逼
+你媽個逼
+你媽死了
+你媽炸了
+去你媽
+去你媽的
+滾你媽的
+你給我去死
+你怎麼不去死
+去吃大便
+狗雜種
+雜種
+狗娘養的
+賤人
+賤貨
+賤種
+臭婊
+傻幣
+煞筆
+屌你老母
+你個傻閪
+屌你老味
+屌你老豆
+屌你
+屌你老母臭閪
+仆你個街
+冚家剷
+冚家鏟
+死撲街
+死仆街
+食屎啦
+食屎狗
+去死啦
+草泥馬
+幹你老木
+操你老媽
+操你祖宗十八代
+滾你媽
+傻嗶
+你他媽的傻逼
+去你娘的啦
+去你的媽
+日你娘
+[粗口]
+臥槽
+幹
+靠北
+靠盃
+三小
+蝦小
+啥小啦
+哇靠
+機八
+他馬的
+臥草
+臥艹
+我他媽
+我他媽的
+他媽的
+他媽
+她媽的
+媽的
+媽蛋
+媽了個逼
+媽個逼
+尼瑪
+尼瑪的
+見鬼了
+操他媽
+去他媽
+去他媽的
+雞巴
+雞掰
+機掰
+機歪
+幹他媽的
+幹他媽
+幹啦
+幹勒
+幹咧
+靠夭
+靠邀
+靠腰
+靠杯
+靠悲
+媽勒
+痴線啦
+黐線啦
+仆街
+撲街
+真他媽
+殺小
+三小啦
+啥小
+幹三小
+靠北啊
+我靠北
+幹他娘
+他媽個逼
+他媽了個逼
+媽的咧
+操他媽的
+[吐槽]
+無語了
+我無語
+真無語
+無言了
+真的很無言
+有夠扯
+太扯了吧
+扯爆了
+我快瘋了
+我要崩潰了
+氣死我了
+氣死了
+氣炸了
+受夠了
+離譜
+離大譜
+太離譜了
+誇張到爆
+太誇張了
+太爛了
+爛透了
+爛死了
+爛到爆
+有夠爛
+有夠瞎
+什麼鬼
+什麼鬼東西
+這什麼東西
+這什麼玩意
+這什麼爛東西
+什麼垃圾
+垃圾程式碼
+垃圾邏輯
+寫得一團糟
+亂七八糟
+一團亂
+你在幹嘛
+你在幹什麼
+你在搞什麼
+你搞錯了吧
+搞什麼鬼
+你在開玩笑嗎
+你在耍我嗎
+你認真的嗎
+你到底會不會
+這都不會
+你到底有沒有看
+聽不懂我說
+講了幾次
+講幾遍了
+說了多少遍
+說了多少次
+說幾遍了
+又錯了
+又改錯了
+還是不行
+還是錯的
+又壞了
+越改越爛
+越改越糟糕
+亂改
+亂寫
+瞎寫
+別瞎搞
+別瞎改
+胡說八道
+胡亂編造
+胡扯八道
+別再唬爛
+唬爛
+廢話真多
+少廢話
+別廢話
+答非所問
+根本沒用
+根本沒改
+浪費我的時間
+浪費時間
+搞咩呀
+搞乜鬼
+咩料呀
+咩鬼嘢
+唔係呀嘛
+有冇搞錯
+乜鬼嘢
+看不懂人話嗎
+有夠離譜
+廢話一堆
+愈改愈爛
+浪費額度
+又在亂改
+狗屁不通啦
+根本沒解決
+
+# en · English
+[骂人·轻度]
+you fool
+you silly fool
+you dummy
+you doofus
+you goof
+you clown
+you dingus
+you dork
+you twit
+you bonehead
+you knucklehead
+you buffoon
+you muppet
+you silly goose
+you are so dumb
+you're so dumb
+are you dumb
+what a dummy
+what a fool
+what a clown
+you suck
+you are clueless
+you're clueless
+you are hopeless
+you're hopeless
+you are terrible
+you're terrible
+you are so bad
+you're so bad
+stupid
+idiotic
+moronic
+[骂人·中度]
+idiot
+idiots
+complete idiot
+absolute idiot
+moron
+morons
+imbecile
+imbeciles
+dumbass
+dumbasses
+dumb ass
+jackass
+jackasses
+asshole
+assholes
+arsehole
+arseholes
+asshat
+asswipe
+jerkoff
+you jerk
+bastard
+bastards
+bitch
+bitches
+dickhead
+dickheads
+dipshit
+shithead
+shitheads
+shit for brains
+dumb shit
+dumbshit
+prick
+douchebag
+douchebags
+scumbag
+wanker
+twat
+retard
+retarded
+loser bot
+you loser
+you are useless
+you're useless
+you are worthless
+you're worthless
+you are a joke
+you're a joke
+you're pathetic
+you are pathetic
+you are garbage
+you're garbage
+you are trash
+you're trash
+you absolute tool
+you suck at this
+you are an idiot
+you're an idiot
+you are stupid
+you're stupid
+are you stupid
+are you an idiot
+are you blind
+are you brain dead
+braindead
+brain-dead
+you have no brain
+shut up
+shut your mouth
+shut the hell up
+go to hell
+screw you
+piss off
+screw yourself
+you stupid
+you absolute idiot
+you are an absolute idiot
+u suck
+you are fucking useless
+[骂人·重度]
+fuck you
+fuck off you idiot
+fuck you asshole
+fuck u bitch
+fuck you bitch
+go fuck urself
+go fuck ur self
+f u c k u
+fuck you and your mother
+fuck u
+fuck off
+fuck right off
+fuck yourself
+go fuck yourself
+go fuck yourselves
+go fuck your self
+go fuck off
+go fuck your mother
+fuck your mother
+fuck your mom
+fuck your mum
+go to fucking hell
+go die
+go kill yourself
+kill yourself
+eat shit
+eat a dick
+suck my dick
+kiss my ass
+piece of shit
+piece of fucking shit
+son of a bitch
+son of a fucking bitch
+son of a whore
+motherfucker
+motherfuckers
+mother fucker
+motherf*cker
+dumb fuck
+dumbfuck
+stupid fuck
+stupid bitch
+stupid asshole
+dumb bitch
+fucking idiot
+fucking moron
+fucking dumbass
+fucking asshole
+fucking clown
+fucking retard
+fucking bastard
+fucking bitch
+you fucking suck
+fuckwit
+fucktard
+fucker
+fuckers
+cunt
+shut the fuck up
+stfu
+gtfo
+f*ck you
+f**k you
+fck you
+fk you
+f u c k you
+f*** you
+f*ck off
+f**k off
+fck off
+go f*ck yourself
+you fucking idiot
+you fucking moron
+you stupid fuck
+you stupid bitch
+you piece of shit
+fuck off already
+go and fuck yourself
+fuck ya
+fuck ur mom
+f*** off
+fuk you
+f**k u
+f*ck u
+go f**k yourself
+you dumb fuck
+screw you asshole
+[粗口]
+wtf
+wth
+omfg
+ffs
+what the fuck
+what the actual fuck
+what the freaking hell
+what the hell
+what the heck
+what the shit
+what the bloody hell
+what the flying fuck
+what in the fuck
+why the fuck
+where the fuck
+how the fuck
+who the fuck
+fuck
+fucks
+fucked
+fucked up
+fuckin
+fucking
+f**k
+f*ck
+fck
+f*cking
+f**king
+fuck me
+fuck this
+fuck that
+fuck it
+fucking hell
+holy fuck
+holy fucking shit
+for fuck's sake
+for fucks sake
+motherfucking
+shit
+shitty
+shite
+shitshow
+shitstorm
+holy fuckin shit
+f*ck this
+fuckin' hell
+shit show
+bullshit
+bull shit
+horseshit
+holy shit
+oh shit
+holy crap
+damn
+dammit
+damn it
+goddamn
+goddammit
+god damn
+god damn it
+goddamned
+crap
+pissed off
+pissed
+bloody hell
+for god's sake
+for christ's sake
+hell no
+the hell is this
+screw this
+screw it
+total bullshit
+what a load of crap
+fuck sake
+fml
+fuk
+fuckin hell
+[吐槽]
+you are wrong again
+you're wrong again
+wrong again
+you messed up
+you screwed up
+you broke it
+you broke it again
+you made it worse
+you missed the point
+you didn't listen
+you're not listening
+you keep ignoring
+you keep repeating
+stop making stuff up
+stop making things up
+stop hallucinating
+stop wasting my time
+stop guessing
+stop lying
+stop breaking things
+stop changing things
+stop repeating yourself
+this makes no sense
+makes zero sense
+this is nonsense
+complete nonsense
+absolute nonsense
+utter nonsense
+what nonsense
+this is absurd
+this is ridiculous
+ridiculous
+this is useless
+utterly useless
+completely useless
+totally useless
+this is garbage
+useless garbage
+absolute garbage
+complete garbage
+this is trash
+this sucks
+what a joke
+what a mess
+what a disaster
+waste of time
+waste of my time
+wasting my time
+waste of tokens
+are you kidding me
+are you serious
+are you for real
+is this a joke
+how many times do i have to
+how many times have i
+i already told you
+i'm fed up
+i've had enough
+i give up on you
+this is so frustrating
+not what i asked
+not even close
+still doesn't work
+it still doesn't work
+you did it again
+same mistake again
+we're going in circles
+you ignored my instructions
+this is fucking stupid
+fucking stupid
+fucking useless
+this is fucking ridiculous
+what a waste
+this is a joke
+
+# ko · 한국어
+[骂人·轻度]
+바보
+바보야
+바보냐
+바보같아
+바보 같아
+멍청이
+멍청아
+멍청하네
+멍청하다
+멍청해
+얼간이
+얼빵하네
+한심하네
+한심하다
+한심해
+답답한 놈
+생각 좀 해
+[骂人·中度]
+병신
+병신아
+병신이냐
+등신
+등신아
+돌대가리
+빡대가리
+머저리
+또라이
+또라이야
+미친놈
+미친년
+미친 새끼
+미친놈아
+미쳤냐
+미쳤니
+멍청한 자식
+넌 바보야
+얼빠진 놈
+미쳤어
+제정신이냐
+개멍청
+새끼야
+쓰레기야
+쓰레기 같은 놈
+쓸모없는 놈
+쓸모없는 새끼
+넌 쓰레기
+너는 쓰레기
+넌 쓸모없어
+무능한 놈
+개자식
+개놈
+개년
+개같은 놈
+꺼져
+닥쳐
+입 닥쳐
+입닥쳐
+눈이 없냐
+뇌가 없냐
+생각이 없냐
+말귀를 못 알아
+돌았냐
+ㅂㅅ
+개소리하네
+멍청한 놈
+니가 뭔데
+병신같아
+멍청한 새끼
+쓰레기 같은
+꺼져라
+[骂人·重度]
+개새끼
+개새끼야
+개 새끼
+개색기
+개새꺄
+개새키
+개쉐끼
+씹새끼
+씹새꺄
+씹새
+씹년
+썅년
+씨발놈
+씨발년
+씨발새끼
+씨발 새끼
+시발놈
+시발년
+시발새끼
+시발 새끼
+씨발 놈
+좆같은 새끼
+좆까
+좆까라
+개병신
+개같은 새끼
+병신새끼
+병신 새끼
+니애미
+니 애미
+느금마
+니미 씨발
+엿먹어
+엿 먹어
+엿이나 먹어
+뒤져라
+뒤져버려
+죽어버려
+죽어 버려
+꺼져버려
+지랄하지 마
+닥쳐 씨발
+개새끼들
+씨발새꺄
+개새낀가
+개새끼네
+개새끼들아
+개자식아
+씨발년아
+씨발놈아
+시발놈아
+개씨발놈
+씹새끼야
+뒤져
+죽어
+죽어라
+지랄하지마
+[粗口]
+씨발
+씨팔
+씹할
+시발
+씨발아
+쒸발
+시팔
+시바알
+씨바
+씨벌
+씨빨
+쉬발
+시벌
+슈발
+ㅅㅂ
+ㅆㅂ
+ㅈㄹ
+ㅈ같
+존나
+졸라
+존나게
+좆같
+좆나
+좆됐
+좆망
+개같다
+개같네
+개빡
+빡치네
+빡친다
+개소리
+헛소리
+지랄
+젠장
+제기랄
+망할 놈의
+미친거아냐
+아이씨
+염병
+썅
+씨바알
+ㅅ발
+ㅆ발
+ㅈ같다
+시부랄
+씨부랄
+개씨발
+좆같다
+좆같네
+[吐槽]
+또 틀렸
+또 틀리
+또 잘못
+또 망쳤
+왜 이래
+뭐 하는 거야
+뭐하는 거야
+뭐하는거야
+뭐하냐
+장난하냐
+장난해
+장난이야
+답답하다
+답답해
+답답하네
+짜증나
+짜증 나
+짜증난다
+화가 난다
+열받네
+어이가 없
+어이없
+황당하네
+기가 막히네
+말도 안 돼
+말이 안 되
+이게 뭐야
+이게 말이 돼
+왜 못 알아들어
+몇 번을 말해
+몇번을 말해
+몇 번이나 말했
+다시 말했잖아
+아직도 안 돼
+똑바로 해
+제대로 좀 해
+제대로 해라
+쓸모없어
+쓸모가 없
+진짜 별로
+엉망이야
+엉망진창
+시간 낭비
+시간낭비
+거짓말하지 마
+지어내지 마
+헛소리하지 마
+그만 좀 해
+또 똑같은 실수
+졸라 답답
+뭐 하는 거냐
+말귀를 못 알아듣네
+진짜 답답
+이게 뭐냐
+
+# es · Español
+[骂人·轻度]
+tonto
+tonta
+tontos
+tontas
+tontito
+bobo
+boba
+bobos
+bobas
+eres torpe
+eres un payaso
+eres una payasa
+pedazo de tonto
+qué tonto eres
+qué bobo eres
+eres un desastre
+eres un pesado
+eres una pesada
+zoquete
+no das una
+[骂人·中度]
+idiota
+idiotas
+imbécil
+imbéciles
+imbecil
+estúpido
+estúpida
+estúpidos
+estúpidas
+estupido
+estupida
+estupidos
+estupidas
+eres inútil
+eres inutil
+eres un inútil
+eres una inútil
+eres un inutil
+inútil de mierda
+eres basura
+eres una basura
+eres una mierda
+no sirves para nada
+no vales para nada
+pendejo
+pendeja
+pendejos
+pendejas
+boludo
+boluda
+pelotudo
+pelotuda
+gilipollas
+gilipolla
+capullo
+cabron
+cabrón
+cabrona
+cabrones
+mamón
+mamon
+mamona
+baboso
+tarado
+tarada
+retrasado mental
+subnormal de mierda
+maldito idiota
+maldito inútil
+pedazo de idiota
+pedazo de imbécil
+bastardo
+bastarda
+payaso de mierda
+vete al diablo
+vete al carajo
+cállate
+callate
+cierra la boca
+vete a la porra
+no tienes cerebro
+eres idiota
+eres estúpido
+eres estúpida
+pelotudos
+zorra de mierda
+[骂人·重度]
+hijo de puta
+hija de puta
+hijos de puta
+hijas de puta
+hijoputa
+hijueputa
+hijaputa
+hijo de perra
+hijo de la gran puta
+hijo de tu puta madre
+hijo de la chingada
+hijo de su puta madre
+la puta que te parió
+la concha de tu madre
+concha de tu madre
+conchetumadre
+chingas a tu madre
+chinga tu madre
+chinga a tu madre
+chingas a tu puta madre
+chingá tu madre
+vete a la mierda
+vete a la chingada
+vete al coño
+vete a tomar por culo
+que te jodan
+que te den por culo
+jódete
+jodete
+que te follen
+me cago en tu puta madre
+me cago en tu madre
+tu puta madre
+come mierda
+comemierda
+pedazo de mierda
+pinche pendejo
+puto idiota
+pinche idiota
+vete a tomar por el culo
+chinga a tu puta madre
+hijo de la gran perra
+maldito hijo de puta
+hijo de puta de mierda
+vete a la mierda cabrón
+puta idiota
+puto imbécil
+puto inútil
+puta mierda de bot
+chúpame la polla
+chupame la pija
+cállate la puta boca
+muérete
+muerete
+púdrete
+pudrete
+malparido
+malparida
+vete a la verga
+andate a la mierda
+ándate a la mierda
+vete a cagar
+a tomar por culo
+vete a la mierda ya
+chinga tu puta madre
+vete a la puta mierda
+hdp
+[粗口]
+mierda
+mierdas
+qué mierda
+que mierda
+qué puta mierda
+puta mierda
+puta
+puto
+putos
+putas
+joder
+jodido
+jodida
+jodidos
+jodidas
+maldita sea
+maldita mierda
+maldita la hora
+carajo
+carajos
+coño
+cojones
+hostia
+hostias
+qué coño
+qué cojones
+qué carajo
+qué carajos
+qué demonios
+qué chingados
+chingados
+chingada madre
+puta madre
+me cago en la puta
+la puta madre
+la puta hostia
+me cago en todo
+me cago en la leche
+me cago en dios
+a la mierda
+a la verga
+verga
+pinche
+no mames
+no manches
+por la puta madre
+maldita sea la hora
+por dios santo
+no jodas
+qué putas
+no me jodas
+la concha de la lora
+chingar
+chingado
+chingada
+qué chingada
+qué cojones pasa
+qué putada
+joder tío
+joder macho
+[吐槽]
+otra vez mal
+otra vez lo mismo
+te equivocaste otra vez
+te has vuelto a equivocar
+otra vez te equivocas
+lo hiciste mal
+lo has hecho mal
+lo rompiste
+lo has roto
+lo has empeorado
+esto es absurdo
+esto es ridículo
+esto es ridiculo
+qué desastre
+vaya desastre
+esto es un desastre
+esto no sirve
+no sirve para nada
+no funciona otra vez
+sigue sin funcionar
+no tiene sentido
+esto no tiene sentido
+qué tontería
+menuda tontería
+qué basura
+vaya basura
+esto es basura
+qué porquería
+esto es una basura
+me estás tomando el pelo
+me estás vacilando
+estás de broma
+estás bromeando
+hablas en serio
+estás de coña
+no entiendes nada
+no me escuchas
+cuántas veces tengo que
+cuántas veces te he dicho
+ya te lo dije
+ya te lo he dicho
+deja de inventar
+deja de mentir
+deja de perder el tiempo
+estoy harto
+estoy harta
+me tienes harto
+me tienes harta
+qué pérdida de tiempo
+pérdida de tiempo
+perdida de tiempo
+me haces perder el tiempo
+no es lo que pedí
+no es lo que te pedí
+esto es frustrante
+te estás riendo de mí
+es una mierda
+lo sigues haciendo mal
+qué absurdo
+no has entendido nada
+
+# ja · 日本語
+[骂人·轻度]
+バカ
+馬鹿
+馬鹿か
+バーカ
+ばーか
+あほう
+アホウ
+あほ
+アホ
+阿呆
+まぬけ
+マヌケ
+間抜け
+おバカ
+おばかさん
+バカなの
+あほか
+アホか
+バカか
+大バカ
+大馬鹿
+ドジなやつ
+おたんこなす
+ポンコツ
+ぽんこつ
+お前アホ
+バカじゃないの
+ばか
+お前はバカ
+バカだな
+バカじゃん
+このバカ
+[骂人·中度]
+バカ野郎
+ばかやろう
+バカヤロー
+馬鹿野郎
+馬鹿やろう
+大馬鹿野郎
+クソバカ
+クソ馬鹿
+クソアホ
+どアホ
+ドアホ
+ド阿呆
+あほんだら
+アホンダラ
+ボケナス
+このボケ
+カス野郎
+このカス
+お前はクズ
+このクズ
+クズ野郎
+このゴミ
+ゴミ野郎
+お前はゴミ
+ゴミai
+クソai
+無能
+能無し
+役立たず
+やくたたず
+阿呆か
+この野郎
+このやろう
+何もできないやつ
+カスが
+クズが
+クズだな
+使えないやつ
+お前使えない
+お前は使えない
+頭悪い
+頭が悪い
+頭おかしい
+頭がおかしい
+脳みそある
+低能
+クソガキ
+クソジジイ
+クソババア
+ド畜生
+てめえ
+てめぇ
+ふざけんなよお前
+黙れ
+だまれ
+黙ってろ
+消えろ
+失せろ
+うせろ
+引っ込め
+嘘つき
+バカタレ
+バカ者
+このバカ野郎
+この馬鹿野郎
+このアホ
+このボケが
+この無能
+馬鹿にしてんの
+頭大丈夫
+最低なやつ
+お前バカ
+ゴミみたいなやつ
+[骂人·重度]
+しねよ
+シネよ
+死んじまえ
+死んでしまえ
+死んでくれ
+死ねよ
+さっさと死ね
+くたばれ
+クタバレ
+地獄に落ちろ
+地獄へ落ちろ
+ぶっ殺す
+ぶっころす
+ぶっ殺してやる
+殺すぞ
+クソ野郎
+糞野郎
+くそ野郎
+クソッタレ
+くそったれ
+クソったれ
+クソカス
+クソゴミ
+クソ無能
+クソくらえ
+糞食らえ
+クソ食らえ
+くそくらえ
+ファックユー
+ファッキュー
+この豚野郎
+このクソ野郎
+死ね
+死ねばいい
+しねばいい
+くたばっちまえ
+バカ死ね
+消えてしまえ
+死にやがれ
+ぶち殺す
+クソがき
+このクソが
+このくそ野郎
+クソ食え
+[粗口]
+クソ
+くそ
+糞ったれ
+くっそ
+クッソ
+ちくしょう
+チクショウ
+畜生め
+ちきしょう
+くそっ
+クソッ
+くそが
+クソが
+くそー
+クソゲー
+クソみたい
+クソすぎ
+クソコード
+クソだな
+なんだこのクソ
+ファック
+ふざけんな
+ふざけるな
+ざけんな
+なめんな
+なめるな
+舐めんな
+舐めるな
+ちくしょー
+なんてこった
+クソだ
+クソみたいな
+くそみたいな
+クッソー
+畜生めが
+[吐槽]
+また間違えた
+また間違ってる
+また間違い
+またミス
+また同じミス
+また壊した
+まだ直ってない
+全然直ってない
+まだ動かない
+何回言えば
+何度言えば
+何度も言った
+さっきも言った
+何やってんの
+何してんの
+何やってるの
+何考えてるの
+何だこれ
+なんだこれ
+何これ
+なにこれ
+意味わからん
+意味がわからない
+意味不明
+ありえない
+あり得ない
+冗談でしょ
+冗談じゃない
+いい加減にしろ
+いい加減にして
+もううんざり
+うんざりだ
+もういいよ
+もうやめて
+もう無理
+話にならない
+話が通じない
+全然違う
+全然ダメ
+全然だめ
+ひどすぎる
+ひどすぎ
+最悪だ
+最悪すぎる
+めちゃくちゃだ
+めちゃくちゃじゃん
+使い物にならない
+使い物にならん
+役に立たない
+時間の無駄
+時間のムダ
+勝手に変えるな
+適当なこと言うな
+嘘つくな
+イライラする
+腹が立つ
+腹立つ
+ムカつく
+むかつく
+やってられない
+やってらんない
+いいかげんにして
+本当にひどい
+またかよ
+何度同じ
+もういい加減にして
+マジで最悪
+なにやってんの
+ふざけてるの
+バグだらけ
+勝手に変えないで
+全然できてない
+
+# de · Deutsch
+[骂人·轻度]
+du depp
+trottel
+depp
+dummkopf
+dummköpfe
+du dödel
+du döskopp
+du pfeife
+du lauch
+du clown
+du witzfigur
+du nase
+du bist doof
+du bist dumm
+du dummkopf
+du bist echt dumm
+was bist du für ein idiot
+du bist so dumm
+bist du dumm
+wie dumm bist du
+du bist zu blöd
+du bist blöd
+bist du blöd
+bist du doof
+du hast keine ahnung
+du checkst nichts
+du kannst gar nichts
+du bist unfähig
+[骂人·中度]
+idioten
+vollidiot
+vollidioten
+volltrottel
+vollpfosten
+vollhorst
+vollspacken
+spacko
+hirni
+hirnlos
+verblödet
+bist du bescheuert
+bist du bekloppt
+bist du behindert
+bist du blind
+hast du kein hirn
+hast du sie noch alle
+du bist nutzlos
+du bist wertlos
+du bist müll
+du bist schrott
+du versager
+du nichtsnutz
+du spinner
+du lappen
+du bastard
+du sau
+du schwein
+du drecksack
+arschloch
+arschlöcher
+arschgeige
+arschgesicht
+arschkriecher
+wixer
+wichser
+wixxer
+kackbratze
+penner
+missgeburt
+halt den mund
+halt die klappe
+halt deine klappe
+halt die fresse
+halt dein maul
+halt's maul
+halts maul
+hau ab
+geh zum teufel
+leck mich
+du nervst
+du idiot
+bist du ein idiot
+du bist ein idiot
+du bist ein vollidiot
+du arsch
+arschloch du
+[骂人·重度]
+fick dich
+fick dich ins knie
+fick dich selbst
+fick deine mutter
+fick deine mama
+ich fick deine mutter
+verpiss dich
+verpiss dich du arschloch
+fick dich doch
+fick dich du idiot
+fick dich du arschloch
+du stück scheisse
+verpiss dich endlich
+lecke mich am arsch
+leck mich am arsch
+leck mich doch am arsch
+geh scheißen
+geh sterben
+verreck
+bring dich um
+halt deine fresse
+halt deine scheiß fresse
+halt die scheißfresse
+hurensohn
+hurensöhne
+hurentochter
+huso
+du hure
+du schlampe
+du fotze
+drecksau
+drecksschwein
+drecksarschloch
+drecksidiot
+scheißkerl
+scheißidiot
+scheiß idiot
+scheiß arschloch
+du stück scheiße
+stück scheiße
+verdammtes arschloch
+verdammter hurensohn
+du hurensohn
+du verdammter idiot
+du verdammtes arschloch
+du scheiß idiot
+fick deine mudda
+du scheißkerl
+du scheisskerl
+scheiss idiot
+scheisskerl
+scheissidiot
+stück scheisse
+geh kacken
+halt die verdammte fresse
+halt die schnauze
+leck mich doch
+fahr zur hölle
+[粗口]
+scheiße
+scheisse
+scheiß
+scheiss
+scheißdreck
+scheissdreck
+scheißegal
+scheiß drauf
+scheiß doch drauf
+scheißcode
+scheißladen
+scheißteil
+scheißzeug
+scheißkram
+scheißendreck
+so ein scheiß
+so eine scheiße
+was für eine scheiße
+was für ein scheiß
+ach du scheiße
+heilige scheiße
+kacke
+so eine kacke
+zum kotzen
+verdammt
+verdammt noch mal
+verdammt nochmal
+verdammte scheiße
+verflucht nochmal
+verfickt
+verfickte
+verfickter
+verficktes
+zum teufel
+was zur hölle
+was zum fick
+was zum teufel
+meine fresse
+ach du kacke
+für den arsch
+im arsch
+am arsch
+verdammt noch eins
+was zur hölle ist das
+scheiss drauf
+was für eine scheisse
+was für ein scheiss
+so eine scheisse
+scheisscode
+scheißdreck nochmal
+ach scheiße
+[吐槽]
+schon wieder falsch
+wieder falsch
+immer noch falsch
+schon wieder kaputt
+schon wieder derselbe fehler
+immer der gleiche fehler
+es geht immer noch nicht
+funktioniert immer noch nicht
+du hast es kaputt gemacht
+du machst alles kaputt
+du hast es schlimmer gemacht
+du verstehst es nicht
+du verstehst gar nichts
+du hörst mir nicht zu
+du hast nichts verstanden
+du hast mich falsch verstanden
+was soll der mist
+was soll das denn
+was machst du da
+was für ein mist
+so ein mist
+was für ein quatsch
+so ein quatsch
+was für ein müll
+das ist müll
+das ist schrott
+so ein schwachsinn
+das ist schwachsinn
+völliger unsinn
+kompletter unsinn
+absoluter blödsinn
+das ist doch lächerlich
+das ist lächerlich
+das ist absurd
+das ist ja peinlich
+das ist eine katastrophe
+das ist ein witz
+ist das dein ernst
+meinst du das ernst
+willst du mich verarschen
+verarschst du mich
+du verarschst mich
+wie oft muss ich
+wie oft soll ich
+wie oft habe ich
+ich hab die schnauze voll
+ich habe die schnauze voll
+ich habe genug
+das nervt
+das ist so nervig
+hör auf zu lügen
+hör auf zu raten
+hör auf damit
+zeitverschwendung
+verschwendest meine zeit
+völlig nutzlos
+komplett nutzlos
+totaler mist
+das ergibt keinen sinn
+das bringt nichts
+du hörst nicht zu
+was ist das für ein mist
+was zum henker
+ich fasse es nicht
+wie bescheuert
+das ist ja ein witz
+immer das gleiche
+das ist doch müll
+du verschwendest meine zeit
+
+# ru · Русский
+[骂人·轻度]
+дурак
+дура
+дураки
+дурачок
+дурачина
+глупец
+глупый бот
+ты глупый
+ты глупая
+ты тупой
+ты тупая
+тупица
+тупишь
+тормозишь
+ты тормоз
+ты клоун
+ты шут
+неумеха
+балбес
+болван
+олух
+бестолочь
+бездарь
+растяпа
+чудик
+[骂人·中度]
+идиот
+идиотка
+идиоты
+дебил
+дебилка
+дебилы
+дебилоид
+имбецил
+кретин
+кретинка
+придурок
+придурки
+тупой идиот
+тупой дебил
+тупорылый
+тупорылая
+тупоголовый
+тупень
+ты слепой
+у тебя мозги есть
+мозгов нет
+безмозглый
+безмозглая
+безмозглое
+ты бесполезен
+ты бесполезна
+ты бесполезный
+ты ничтожество
+ты мусор
+урод
+уродина
+козёл
+козел
+сволочь
+гадина
+мразь
+ублюдок
+засранец
+говнюк
+скотина
+бестолковый бот
+тварь
+заткнись
+пошёл вон
+пошел вон
+иди к чёрту
+иди к черту
+отвали
+катись отсюда
+ты дурак
+ты идиот
+ты дебил
+ты тупой что ли
+ты что тупой
+ты тупой бот
+дебильный
+осёл
+ты осел
+пошёл к чёрту
+пошел к черту
+иди лесом
+ты болван
+конченый идиот
+[骂人·重度]
+иди нахуй
+иди на хуй
+иди нахер
+иди на хер
+пошёл нахуй
+пошел нахуй
+пошла нахуй
+пошли нахуй
+пошёл на хуй
+пошел на хуй
+пошла на хуй
+пошёл ты нахуй
+пошел ты нахуй
+пошёл ты на хуй
+пошел ты на хуй
+иди ты нахуй
+иди ты на хуй
+пошёл нахер
+пошел нахер
+пошёл на хер
+пошел на хер
+иди в жопу
+пошёл в жопу
+пошел в жопу
+отъебись
+отъебитесь
+заебал
+заебала
+ты заебал
+заебали
+ты сука
+сукин сын
+сука тупая
+тупая сука
+ебанат
+еблан
+ебланище
+долбоёб
+долбоеб
+долбоёбы
+долбоебы
+мудак
+мудаки
+уёбок
+уебок
+уёбище
+уебище
+выблядок
+гандон
+говноед
+кусок говна
+тупое говно
+ёбаный идиот
+ебаный идиот
+ёбаный дебил
+ебаный дебил
+ёбаная тварь
+ебаная тварь
+ебал твою мать
+ёб твою мать
+еб твою мать
+соси хуй
+пошёл ты в жопу
+сдохни
+чтоб ты сдох
+убейся
+пошел ты в жопу
+иди нахуй сука
+пошол нахуй
+пошел нах
+иди нах
+съебись
+пошёл ты к чёрту
+конченый дебил
+тупой долбоёб
+тупой долбоеб
+ёбнутый
+ебнутый
+ёбаный урод
+ебаный урод
+иди к хуям
+мразь ебаная
+мразь ёбаная
+блядский сын
+[粗口]
+блядь
+блять
+бля
+бл@ть
+ёпт
+епт
+ёпта
+нахрена
+по хуй
+ебануться можно
+бляха муха
+сука
+сука блять
+сука блядь
+пиздец
+пизда
+пздц
+пипец
+капец
+нахуй
+на хуй
+нахер
+на хер
+нафиг
+какого хрена
+какого чёрта
+какого черта
+какого хуя
+что за хуйня
+что за хрень
+хуйня
+херня
+хрень
+хуй
+хуёво
+хуево
+хуёвый
+хуевый
+ни хрена
+нихрена
+ни хуя
+нихуя
+нифига
+похуй
+похер
+ёб твою
+ёбаный
+ебаный
+ёбаная
+ебаная
+ёбаное
+ебаное
+ебать
+ебануться
+охуеть
+охренеть
+говно
+дерьмо
+чёрт побери
+черт побери
+твою мать
+да чтоб тебя
+в жопу
+это пиздец
+ебучий
+ебучая
+блд
+блть
+бляха-муха
+охуенно
+блядство
+херово
+твою ж мать
+ё-моё
+елки-палки
+чёрт возьми
+черт возьми
+пиздос
+сука бля
+блэт
+бляха блин
+[吐槽]
+опять ошибка
+опять не то
+опять неправильно
+снова неправильно
+снова ошибка
+всё ещё не работает
+все еще не работает
+опять не работает
+ты опять сломал
+ты всё сломал
+ты все сломал
+ты всё испортил
+ты все испортил
+стало ещё хуже
+стало еще хуже
+ты ничего не понял
+ты меня не слушаешь
+ты не понимаешь
+ты издеваешься
+ты прикалываешься
+ты шутишь
+ты серьёзно
+ты серьезно
+что ты творишь
+что за бред
+полный бред
+это бред
+что за чушь
+полная чушь
+что за ерунда
+что за фигня
+что за ужас
+это ужасно
+это кошмар
+это абсурд
+это бессмысленно
+это бесполезно
+толку ноль
+какой кошмар
+хватит врать
+хватит придумывать
+хватит уже
+перестань врать
+сколько можно
+сколько раз повторять
+сколько раз говорить
+сколько раз я говорил
+я же сказал
+я же просил
+мне надоело
+надоело уже
+достало уже
+меня бесит
+бесит уже
+я устал от этого
+трата времени
+зря потратил время
+ты тратишь моё время
+ты тратишь мое время
+дичь какая-то
+ты меня не понял
+сколько раз тебе говорить
+сколько тебе повторять
+пустая трата времени
+что за дичь
+ну блин
+я устал повторять
+опять та же ошибка
+это просто ужас
+ничего не работает
+кошмар какой-то
