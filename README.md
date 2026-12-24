@@ -6,7 +6,23 @@
 
 在你自己的电脑上打开网页，点一次 **开始扫描**，就能看到跨助手的年度码德报告。支持按助手和日期筛选、比较命中率、查看时段分布、隐藏敏感词和生成社交分享图。灵感来自 [Yeuoly/maleme](https://github.com/Yeuoly/maleme)。
 
-## 快速开始
+## [下载 v1.0.0 便携版](https://github.com/MisakaSFO/MaDeLint/releases/tag/v1.0.0)
+
+**完整解压，运行启动器，在浏览器中点击「开始扫描」。** 各平台的便携包都包含 Node.js 和编译好的 React 界面，可以离线运行。对话留在本机。
+
+**Extract the whole archive, run the launcher and click Start scan.** The portable builds include Node.js and the React app. Your conversations stay on your device.
+
+| 系统 / OS | Intel 或 AMD · x64 | ARM64 | 启动器 / Launcher |
+| --- | --- | --- | --- |
+| Windows | [x64 ZIP](https://github.com/MisakaSFO/MaDeLint/releases/download/v1.0.0/madelint-1.0.0-windows-x64.zip) | [ARM64 ZIP](https://github.com/MisakaSFO/MaDeLint/releases/download/v1.0.0/madelint-1.0.0-windows-arm64.zip) | `MaDeLint.cmd` |
+| macOS | [Intel](https://github.com/MisakaSFO/MaDeLint/releases/download/v1.0.0/madelint-1.0.0-macos-x64.tar.gz) | [Apple Silicon](https://github.com/MisakaSFO/MaDeLint/releases/download/v1.0.0/madelint-1.0.0-macos-arm64.tar.gz) | `MaDeLint.command` |
+| Linux · glibc | [x64](https://github.com/MisakaSFO/MaDeLint/releases/download/v1.0.0/madelint-1.0.0-linux-x64.tar.gz) | [ARM64](https://github.com/MisakaSFO/MaDeLint/releases/download/v1.0.0/madelint-1.0.0-linux-arm64.tar.gz) | `./madelint` |
+
+- macOS 的 M 系列芯片请下载 Apple Silicon。Windows 和 Linux 的常见 Intel、AMD 电脑请选择 x64。
+- 如浏览器没有自动打开，请复制终端显示的完整本机网址。按 `Ctrl+C` 停止服务。加 `--demo` 可体验虚构数据。
+- 启动脚本未经代码签名，系统可能提示确认。可用 [SHA256SUMS.txt](https://github.com/MisakaSFO/MaDeLint/releases/download/v1.0.0/SHA256SUMS.txt) 核对下载文件。
+
+## 通过 npm 启动
 
 需要 Node.js 22.15 或以上版本，推荐 Node.js 24。请先确认 [npm 上的 madelint](https://www.npmjs.com/package/madelint) 指向本仓库。若尚未发布，请[从源码启动](#从源码启动)。发布后任选一条命令即可。
 
