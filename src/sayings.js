@@ -53,4 +53,11 @@ export const sayings = [
   'Что за бред?',
   'Ты серьёзно?',
   'Опять не работает!',
+  'Dalga mı geçiyorsun?',
+  'Yine bozdun!',
+  'Yine yanlış!',
+  'Kaç kere söyledim?',
+  'Ben bunu istemedim.',
+  'Saçmalama!',
+  'Hâlâ çalışmıyor!',
 ]

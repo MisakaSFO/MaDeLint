@@ -1142,7 +1142,7 @@ progress {
   --font: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', sans-serif;
   word-break: keep-all;
 }
-:root:is(:lang(en), :lang(es), :lang(de), :lang(ru)) {
+:root:is(:lang(en), :lang(es), :lang(de), :lang(ru), :lang(tr)) {
   --font: var(--latin);
 }
 .bar .actions:has(.privacy:only-child) {
