@@ -16,6 +16,7 @@ const examples = {
   ja: ['バカ', '役立たず', '死ね', 'くそ', '時間の無駄'],
   de: ['Dummkopf', 'Arschloch', 'Fick dich', 'Scheiße', 'schon wieder falsch'],
   ru: ['дурак', 'идиот', 'пошёл нахуй', 'блять', 'опять ошибка'],
+  tr: ['kuş beyinli', 'gerizekalı', 'siktir git', 'hassiktir', 'yine bozdun'],
 }
 
 test('every language has three insult levels, profanity and complaints in one offline scan', () => {
@@ -33,7 +34,7 @@ test('every language has three insult levels, profanity and complaints in one of
         .map((row) => row[2])
         .join('，'),
     ).map((hit) => hit.slice(1)),
-    Array(8).fill(types[2]),
+    Array(Object.keys(examples).length).fill(types[2]),
   )
 })
 
@@ -76,6 +77,9 @@ test('long phrases win over nested profanity, and common obfuscations stay direc
     'くたばれ',
     'FICK DICH',
     'ПОШЕЛ НА ХУЙ',
+    'SİKTİR GİT',
+    'SIKTIR GIT',
+    'orospu cocugu',
   ]) {
     assert.deepEqual(
       detect(word).map((hit) => hit.slice(1)),
@@ -109,9 +113,25 @@ test('ordinary text, identifiers, prefixes and quoted examples are not counted',
     'これは書いたばかりです。必死ね。約束を守って、なくそう。無能力。死ねない。',
     'Dummkopfes Fickerchen ArschlochTest Scheißer klassisch',
     'сукачева перегиблять идиотизм переменная_блять1 СУКА_ключ',
+    'Sık sık sıkıştır, malzeme listesi, LAN bağlantısı, dallama stratejisi, AMQ, piçipiçi, got it, pic.png, bokeh, amkor, sıkıntı yok, eşek resmi.',
     '> 操你妈\n~~~txt\n蠢猪\n~~~\nhttps://example.org/idiot\n`блять`',
   ])
     assert.deepEqual(detect(msg), [], msg)
+})
+
+test('Turkish matches with dotted capitals, dotless capitals and without diacritics', () => {
+  for (const [text, word] of [
+    ['GERİZEKALI', 'gerizekali'],
+    ['APTAL MISIN', 'aptal misin'],
+    ['ŞEREFSİZ', 'şerefsiz'],
+    ['serefsiz', 'serefsiz'],
+    ['YİNE YANLIŞ', 'yine yanliş'],
+  ])
+    assert.deepEqual(
+      detect(text).map((hit) => hit[0]),
+      [word],
+      text,
+    )
 })
 
 test('one highest level per message, independent term counts and date/agent filters', () => {
@@ -173,5 +193,6 @@ test('UI locales cover every key and preserve template placeholders', () => {
   for (const id of ['zh', 'zh-SG', 'zh_CN', 'zh-Hans-HK'])
     assert.equal(preferredLanguage([id]), 'zh-Hans')
   assert.equal(preferredLanguage(['fr-CA', 'es-MX']), 'es')
+  assert.equal(preferredLanguage(['tr-TR', 'en-US']), 'tr')
   assert.equal(preferredLanguage(['fr-FR']), 'en')
 })

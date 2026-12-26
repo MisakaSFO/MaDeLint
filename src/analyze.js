@@ -5,6 +5,8 @@ const normalized = (s) =>
   s
     .normalize('NFKC')
     .toLowerCase()
+    // Turkish İ lowercases to i plus a combining dot.
+    .replace(/i\u0307/gu, 'i')
     .replace(/[’‘]/gu, "'")
     .replace(/[ \t]+/g, ' ')
     .replace(/[\u200b-\u200d\ufeff]/gu, '')

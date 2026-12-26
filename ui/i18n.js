@@ -6,8 +6,9 @@ import es from './locales/es.json' with { type: 'json' }
 import ja from './locales/ja.json' with { type: 'json' }
 import de from './locales/de.json' with { type: 'json' }
 import ru from './locales/ru.json' with { type: 'json' }
+import tr from './locales/tr.json' with { type: 'json' }
 
-export const locales = { 'zh-Hans': simplified, 'zh-Hant': traditional, en, ko, es, ja, de, ru }
+export const locales = { 'zh-Hans': simplified, 'zh-Hant': traditional, en, ko, es, ja, de, ru, tr }
 export const names = {
   'zh-Hans': '简体中文',
   'zh-Hant': '繁體中文',
@@ -17,6 +18,7 @@ export const names = {
   ja: '日本語',
   de: 'Deutsch',
   ru: 'Русский',
+  tr: 'Türkçe',
 }
 export function preferredLanguage(languages) {
   for (const code of languages) {
