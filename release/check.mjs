@@ -20,6 +20,10 @@ if (process.argv[2] === '--extracted') {
   const { createSession, serve } = await load('server.js')
   const assets = await bundle()
   assert(assets.js.length > 10000 && assets.css.length > 1000)
+  assert(assets.js.includes('MaDe raporum'), 'Missing Turkish UI in bundled app')
+  const { detector } = await load('analyze.js')
+  const { lexicon } = await load('report.js')
+  assert.deepEqual(detector(lexicon)('YİNE YANLIŞ'), [['yine yanliş', '吐槽']])
   const options = { home: tmpdir(), demo: true, env: {} }
   const session = createSession(options)
   try {
